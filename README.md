@@ -12,8 +12,8 @@ Zest is a browser extension for managing RSS feeds privately developed by [@happ
 
 ## Links
 - [Main repository](https://github.com/happytodev/zest) (private)
-- [Extension on Chrome Web Store](https://chrome.google.com/webstore/detail/zest/...)
-- [Extension on Firefox Add-ons](https://addons.mozilla.org/firefox/addon/zest/)
+- [Extension on Chrome Web Store](https://chromewebstore.google.com/detail/zest/fjfobhbbhackgomgldefnaanienlfhmp)
+- [Extension on Firefox Add-ons](https://addons.mozilla.org/fr/firefox/addon/zest-curator/)
 
 ---
 *Note: This is a public space for community interaction. The main codebase remains private.*
